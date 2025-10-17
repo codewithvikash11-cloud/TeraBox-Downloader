@@ -1,4 +1,4 @@
-import { Download } from "lucide-react";
+import logo from "@/assets/logo.png";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -7,10 +7,12 @@ const Footer = () => {
     <footer className="border-t border-border/40 bg-card py-12">
       <div className="container mx-auto max-w-7xl px-4">
         <div className="mb-8 flex flex-col items-center justify-between gap-6 md:flex-row">
-          <div className="flex items-center gap-2">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-accent shadow-elegant">
-              <Download className="h-5 w-5 text-white" />
-            </div>
+          <div className="flex items-center gap-3">
+            <img 
+              src={logo} 
+              alt="TeraBox Downloader Logo" 
+              className="h-10 w-10 object-contain"
+            />
             <span className="text-xl font-bold">TeraBox Downloader</span>
           </div>
 
